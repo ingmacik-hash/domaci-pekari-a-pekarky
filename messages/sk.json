@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "siteName": "Domáci pekári a pekárky",
+    "shortName": "Pekári",
+    "title": "Domáci pekári a pekárky – receptár",
+    "description": "Receptár domácich pekárov a pekárok: chlieb, pečivo, koláče a kvások."
+  },
+  "brand": "Domáci pekári <em>a pekárky</em>",
+  "header": {
+    "searchLabel": "Hľadať recept",
+    "searchPlaceholder": "Hľadaj recept alebo surovinu…",
+    "favorites": "Obľúbené recepty",
+    "signIn": "Prihlásiť sa",
+    "register": "Registrácia",
+    "addRecipe": "+ Pridať recept",
+    "menu": "Menu"
+  },
+  "nav": {
+    "label": "Kategórie",
+    "allRecipes": "Všetky recepty",
+    "categories": "Kategórie ▾",
+    "videos": "▶ Videorecepty"
+  },
+  "footer": {
+    "about": "Komunita ľudí, ktorí pečú doma. Recepty overené v domácich kuchyniach.",
+    "recipes": "Recepty",
+    "community": "Komunita",
+    "addRecipe": "Pridať recept",
+    "videos": "Videorecepty",
+    "favorites": "Moje obľúbené",
+    "account": "Môj účet",
+    "info": "Informácie",
+    "contact": "Kontakt",
+    "rules": "Pravidlá komunity",
+    "ads": "Reklama",
+    "privacy": "Ochrana osobných údajov (GDPR)",
+    "privacySettings": "Nastavenie súkromia",
+    "cookies": "Používanie cookies",
+    "copyright": "© {year} Domáci pekári a pekárky · Fotografie: Wikimedia Commons a autori receptov (uvedení pri receptoch)",
+    "showDesktop": "🖥 Zobraziť počítačovú verziu",
+    "showMobile": "📱 Zobraziť mobilnú verziu"
+  },
+  "home": {
+    "title": "Domáci pekári a pekárky",
+    "preparing": "Recepty sem práve sťahujeme. Čoskoro ich tu nájdeš všetky."
+  },
+  "notFound": {
+    "title": "Stránka sa nenašla",
+    "text": "Táto adresa neexistuje alebo sa zmenila.",
+    "home": "Späť na úvod"
+  },
+  "serverError": {
+    "title": "Niečo sa pokazilo",
+    "text": "Stránku sa nepodarilo načítať. Skús to znova o chvíľu.",
+    "retry": "Skúsiť znova",
+    "home": "Späť na úvod"
+  },
+  "toast": {
+    "comingSoon": "Pripravujeme – túto funkciu spustíme čoskoro."
+  },
+  "errors": {
+    "invalid_input": "Niektoré údaje nie sú správne. Skontroluj ich a skús to znova.",
+    "invalid_json": "Požiadavku sa nepodarilo prečítať. Obnov stránku a skús to znova.",
+    "forbidden_origin": "Požiadavka neprišla z tohto webu. Obnov stránku a skús to znova.",
+    "payload_too_large": "Posielaš priveľa údajov naraz. Skráť text a skús to znova.",
+    "not_found": "Toto sa nenašlo. Možno to už niekto zmazal.",
+    "internal": "Niečo sa pokazilo na našej strane. Skús to znova o chvíľu."
+  }
+}

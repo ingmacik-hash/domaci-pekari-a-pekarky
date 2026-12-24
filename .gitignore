@@ -1,2 +1,13 @@
-# Vygenerovaný náhľad (vytvor-nahlad.ps1), dá sa kedykoľvek vytvoriť znova
-domaci-pekari-nahlad.html
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
+.DS_Store
+
+# Vygenerovaný náhľad pôvodného webu (vytvor-nahlad.ps1), dá sa kedykoľvek vytvoriť znova
+povodny-web/domaci-pekari-nahlad.html
